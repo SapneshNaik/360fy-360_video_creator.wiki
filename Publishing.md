@@ -1,0 +1,4 @@
+In March 2015, YouTube officially launched the ability for users to view and upload 360-degree videos, with playback on its website and its Android mobile apps. Parent company Google also announced that it would collaborate with camera manufacturers to make it easier for creators to upload 360-degree content recorded with their products to YouTube.[11] Facebook (parent company of VR headset maker Oculus VR) followed suit by adding 360-degree video support in September 2015.[2]
+
+Google Cardboard, which is typically distributed in the form of do-it-yourself kits consisting of low-cost materials and components,[13] has been credited with helping virtual reality become more readily available to the general public, and helping boost the adoption of 360-degree video by publishers, such as mainstream journalists and media brands.[14]
+
